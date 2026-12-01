@@ -1,0 +1,10 @@
+/vendor_dlkm/etc/NOTICE.xml.gz
+/vendor_dlkm/etc/build.prop
+/vendor_dlkm/etc/fs_config_dirs
+/vendor_dlkm/etc/fs_config_files
+/vendor_dlkm/lib/modules/input_booster_lkm.ko
+/vendor_dlkm/lib/modules/modules.alias
+/vendor_dlkm/lib/modules/modules.dep
+/vendor_dlkm/lib/modules/modules.load
+/vendor_dlkm/lib/modules/modules.softdep
+/vendor_dlkm/lib/modules/sec_debug_coredump.ko

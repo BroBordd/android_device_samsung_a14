@@ -1,0 +1,15 @@
+/vendor/lib/modules:
+input_booster_lkm.ko
+modules.alias
+modules.dep
+modules.load
+modules.softdep
+sec_debug_coredump.ko
+
+/vendor_dlkm/lib/modules:
+input_booster_lkm.ko
+modules.alias
+modules.dep
+modules.load
+modules.softdep
+sec_debug_coredump.ko

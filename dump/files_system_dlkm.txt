@@ -1,0 +1,4 @@
+/system_dlkm/etc/NOTICE.xml.gz
+/system_dlkm/etc/build.prop
+/system_dlkm/etc/fs_config_dirs
+/system_dlkm/etc/fs_config_files
