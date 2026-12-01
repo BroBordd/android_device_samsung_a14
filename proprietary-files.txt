@@ -1,0 +1,19 @@
+# Starter list. The device keeps its STOCK vendor partition, so this is only needed once you
+# build your own vendor image. Generate the real list from the mounted vendor.img:
+#   (cd /data/local/tmp/vmnt && find . -type f | sort) > all_vendor_files.txt
+# Samsung-specific HAL services seen on the device (vendor/bin/hw):
+vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64
+vendor/bin/hw/vendor.samsung.hardware.health-service
+vendor/bin/hw/vendor.samsung.hardware.light-service
+vendor/bin/hw/vendor.samsung.hardware.thermal-service
+vendor/bin/hw/vendor.samsung.hardware.vibrator-service
+vendor/bin/hw/vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0-service
+vendor/bin/hw/android.hardware.power.samsung-service
+vendor/bin/hw/android.hardware.security.keymint-service
+vendor/bin/hw/android.hardware.graphics.composer@2.2-service
+vendor/bin/hw/android.hardware.graphics.allocator@4.0-service
+vendor/lib64/hw/camera.unihal.default.so
+vendor/lib64/hw/camera.s5e3830.so
+vendor/lib64/hw/hwcomposer.s5e3830.so
+vendor/lib64/hw/audio.sec_primary.default.so
+vendor/lib64/hw/vulkan.mali.so
