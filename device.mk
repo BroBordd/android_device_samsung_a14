@@ -25,7 +25,6 @@ TARGET_SCREEN_HEIGHT := 2408
 TARGET_SCREEN_WIDTH := 1080
 
 # fstab / init (the real vendor partition is stock, these are for build-time checks and recovery)
-PRODUCT_PACKAGES += fstab.s5e3830
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/rootdir/etc/fstab.s5e3830:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.s5e3830 \
     $(LOCAL_PATH)/rootdir/etc/fstab.s5e3830:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/fstab.s5e3830 \
