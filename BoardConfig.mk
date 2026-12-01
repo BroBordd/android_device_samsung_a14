@@ -39,7 +39,7 @@ BOARD_KERNEL_OFFSET := 0x10008000
 BOARD_RAMDISK_OFFSET := 0x11000000
 BOARD_KERNEL_TAGS_OFFSET := 0x10000100
 BOARD_DTB_OFFSET := 0x11f00000
-BOARD_BOOTCONFIG := buildtime_bootconfig=enable
+# Stock vendor_boot carries no bootconfig (size 0); the bootloader supplies androidboot.* itself.
 BOARD_MKBOOTIMG_ARGS := \
     --header_version $(BOARD_BOOT_HEADER_VERSION) \
     --base $(BOARD_KERNEL_BASE) \

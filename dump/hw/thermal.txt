@@ -1,0 +1,5 @@
+/sys/class/thermal/thermal_zone0 LITTLE0
+/sys/class/thermal/thermal_zone1 LITTLE1
+/sys/class/thermal/thermal_zone2 G3D
+/sys/class/thermal/thermal_zone3 ac
+/sys/class/thermal/thermal_zone4 battery

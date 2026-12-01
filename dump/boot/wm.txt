@@ -1,0 +1,3 @@
+Physical size: 1080x2408
+Physical density: 450
+Override density: 338

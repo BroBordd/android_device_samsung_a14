@@ -1,0 +1,1007 @@
+DISPLAY MANAGER (dumpsys display)
+  mSafeMode=false
+  mPendingTraversal=false
+  mViewports=[DisplayViewport{type=INTERNAL, valid=true, isActive=true, displayId=0, uniqueId='local:0', physicalPort=0, orientation=0, logicalFrame=Rect(0, 0 - 1080, 2408), physicalFrame=Rect(0, 0 - 1080, 2408), deviceWidth=1080, deviceHeight=2408}]
+  mDefaultDisplayDefaultColorMode=0
+  mWifiDisplayScanRequestCount=0
+  mStableDisplaySize=Point(1080, 2408)
+  mMinimumBrightnessCurve=[(0.0, 0.0), (2000.0, 50.0), (4000.0, 90.0)]
+
+  mHdrConversionMode=HdrConversionMode{ConversionMode=HDR_CONVERSION_SYSTEM, PreferredHdrOutputType=HDR_TYPE_INVALID}
+
+Display States: size=1
+  Display Id=0
+  Display State=ON
+  Display Brightness=0.6509804
+  Display SdrBrightness=0.6509804
+
+Display State Limit Locks: size=0
+
+Display State Limits: size=1
+  Display Id=0
+  Display State Limit=UNKNOWN
+
+Display Adapters: size=4
+  LocalDisplayAdapter
+  VirtualDisplayAdapter
+  OverlayDisplayAdapter
+    mCurrentOverlaySetting=
+    mOverlays: size=0
+  WifiDisplayAdapter
+    mCurrentStatus=WifiDisplayStatus{featureState=2, scanState=0, activeDisplayState=0, activeDisplay=null, displays=[], sessionInfo=WifiDisplaySessionInfo:
+        Client/Owner: Client
+        GroupId: 
+        Passphrase: 
+        SessionId: 0
+    mFeatureState=2
+    mScanState=0
+    mDisplays=[]
+    mAvailableDisplays=[]
+    mRememberedDisplays=[]
+    mPendingStatusChangeBroadcast=false
+    mSupportsProtectedBuffers=false
+    mDisplayController:
+      mWifiDisplayOnSetting=false
+      mWifiP2pEnabled=true
+      mWfdEnabled=false
+      mWfdEnabling=false
+      mNetworkInfo=null
+      mScanRequested=false
+      mDiscoverPeersInProgress=false
+      mDesiredDevice=null
+      mConnectingDisplay=null
+      mDisconnectingDisplay=null
+      mCancelingDisplay=null
+      mConnectedDevice=null
+      mConnectionRetriesLeft=0
+      mRemoteDisplay=null
+      mRemoteDisplayInterface=null
+      mRemoteDisplayConnected=false
+      mAdvertisedDisplay=null
+      mAdvertisedDisplaySurface=null
+      mAdvertisedDisplayWidth=0
+      mAdvertisedDisplayHeight=0
+      mAdvertisedDisplayFlags=0
+      mAvailableWifiDisplayPeers: size=0
+
+Display Devices: size=1
+    mAdapter=LocalDisplayAdapter
+    mUniqueId=local:0
+    mDisplayToken=android.os.BinderProxy@4b5c901
+    mCurrentLayerStack=0
+    mCurrentFlags=1
+    mCurrentOrientation=0
+    mCurrentLayerStackRect=Rect(0, 0 - 1080, 2408)
+    mCurrentDisplayRect=Rect(0, 0 - 1080, 2408)
+    mCurrentSurface=null
+    mPhysicalDisplayId=0
+    mDisplayModeSpecs={baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (0.0 60.0)}
+    mDisplayModeSpecsInvalid=false
+    mDefaultModeId=1
+    mUserPreferredModeId=-1
+    mState=ON
+    mCommittedState=ON
+    mBrightnessState=0.6509804
+    mBacklightAdapter=BacklightAdapter [useSurfaceControl=false (force_anyway? false), backlight=com.android.server.lights.LightsService$LightImpl@f7549f3]
+    mAllmSupported=false
+    mAllmRequested=false
+    mGameContentTypeSupported=false
+    mGameContentTypeRequested=false
+    mStaticDisplayInfo=StaticDisplayInfo{isInternal=true, density=2.8125, secure=true, deviceProductInfo=null, installOrientation=0}
+    mSfDisplayModes=
+      DisplayMode{id=0, width=1080, height=2408, xDpi=403.411, yDpi=399.759, refreshRate=60.000004, appVsyncOffsetNanos=0, presentationDeadlineNanos=17666666, supportedHdrTypes=[], group=0}
+    mSupportedModes=
+      DisplayModeRecord{mMode={id=1, width=1080, height=2408, fps=60.000004, alternativeRefreshRates=[], supportedHdrTypes=[]}}
+    mSupportedColorModes=[0]
+    mDisplayDeviceConfig=DisplayDeviceConfig{mLoadedFrom=<config.xml>, mBacklightMinimum=0.003921569, mBacklightMaximum=1.2, mBrightnessDefault=0.5019608, mQuirks=null, isHbmEnabled=true, mHbmData=HBM{minLux: 3000.0, transition: 1.0, timeWindow: 0ms, timeMax: 0ms, timeMin: 0ms, allowInLowPowerMode: true, minimumHdrPercentOfScreen: 0.5} , mSdrToHdrSpline=null, mThermalBrightnessThrottlingDataMapByThrottlingId={}
+    , mBrightnessRampFastDecrease=0.70588243, mBrightnessRampFastIncrease=0.70588243, mBrightnessRampSlowDecrease=0.23529413, mBrightnessRampSlowIncrease=0.23529413, mBrightnessRampDecreaseMaxMillis=0, mBrightnessRampIncreaseMaxMillis=0
+    , mAmbientHorizonLong=2500, mAmbientHorizonShort=600
+    , mScreenDarkeningMinThreshold=0.0, mScreenDarkeningMinThresholdIdle=0.0, mScreenBrighteningMinThreshold=0.0, mScreenBrighteningMinThresholdIdle=0.0, mAmbientLuxDarkeningMinThreshold=0.0, mAmbientLuxDarkeningMinThresholdIdle=0.0, mAmbientLuxBrighteningMinThreshold=0.0, mAmbientLuxBrighteningMinThresholdIdle=0.0
+    , mScreenBrighteningLevels=[0.0], mScreenBrighteningPercentages=[10.0], mScreenDarkeningLevels=[0.0], mScreenDarkeningPercentages=[20.0], mAmbientBrighteningLevels=[0.0], mAmbientBrighteningPercentages=[10.0], mAmbientDarkeningLevels=[0.0], mAmbientDarkeningPercentages=[20.0]
+    , mAmbientBrighteningLevelsIdle=[0.0], mAmbientBrighteningPercentagesIdle=[10.0], mAmbientDarkeningLevelsIdle=[0.0], mAmbientDarkeningPercentagesIdle=[20.0], mScreenBrighteningLevelsIdle=[0.0], mScreenBrighteningPercentagesIdle=[10.0], mScreenDarkeningLevelsIdle=[0.0], mScreenDarkeningPercentagesIdle=[20.0]
+    , mAmbientLightSensor=Sensor{type: , name: , refreshRateRange: [0.0, Infinity]} , mScreenOffBrightnessSensor=Sensor{type: null, name: null, refreshRateRange: [0.0, Infinity]} , mProximitySensor=Sensor{type: null, name: null, refreshRateRange: [0.0, Infinity]} , mRefreshRateLimitations= [], mDensityMapping= null, mAutoBrightnessBrighteningLightDebounce= -1, mAutoBrightnessDarkeningLightDebounce= -1, mBrightnessLevelsLux= [0.0, 8.0, 15.0, 30.0, 50.0, 70.0, 100.0, 200.0, 300.0, 500.0, 700.0, 1000.0, 2000.0, 3000.0, 4000.0], mBrightnessLevelsNits= [], mDdcAutoBrightnessAvailable= true, mAutoBrightnessAvailable= true
+    , mDefaultLowBlockingZoneRefreshRate= 0, mDefaultHighBlockingZoneRefreshRate= 0, mDefaultPeakRefreshRate= 120, mDefaultRefreshRate= 0, mRefreshRateZoneProfiles= {}, mDefaultRefreshRateInHbmHdr= 0, mDefaultRefreshRateInHbmSunlight= 0, mRefreshRateThrottlingMap= {}
+    , mLowDisplayBrightnessThresholds= [], mLowAmbientBrightnessThresholds= [], mHighDisplayBrightnessThresholds= [], mHighAmbientBrightnessThresholds= []
+    , mScreenOffBrightnessSensorValueToLux=null
+    , mUsiVersion= null, mUseSurfaceControlBrightness=false}
+
+LogicalDisplayMapper:
+  mSingleDisplayDemoMode=false
+  mDeviceStatesOnWhichToWakeUp={}
+  mDeviceStatesOnWhichToSleep={}
+  mInteractive=true
+  mBootCompleted=true
+  
+  mDeviceState=0
+  mPendingDeviceState=-1
+  mDeviceStateToBeAppliedAfterBoot=-1
+  
+  Logical Displays: size=1
+  Display 0:
+    mDisplayId=0
+    mIsEnabled=true
+    mIsInTransition=false
+    mLayerStack=0
+    mPosition=-1
+    mHasContent=true
+    mDesiredDisplayModeSpecs={baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (0.0 60.0)}
+    mRequestedColorMode=0
+    mDisplayOffset=(0, 0)
+    mDisplayScalingDisabled=false
+    mPrimaryDisplayDevice=Built-in Screen
+    mRequestedMinimalPostProcessing=false
+    mFrameRateOverrides=[]
+    mDisplayGroupName=
+    mThermalBrightnessThrottlingDataId=default
+    mLeadDisplayId=-1
+    mLayoutLimitedRefreshRate=null
+    mThermalRefreshRateThrottling={}
+  
+  DeviceStateToLayoutMap:
+    Registered Layouts:
+
+Callbacks: size=14
+  0: mPid=1308, mWifiDisplayScanRequested=false, mWifiDisplayScanRequestedTime=null
+  1: mPid=1721, mWifiDisplayScanRequested=false, mWifiDisplayScanRequestedTime=null
+  2: mPid=1745, mWifiDisplayScanRequested=false, mWifiDisplayScanRequestedTime=null
+  3: mPid=2143, mWifiDisplayScanRequested=false, mWifiDisplayScanRequestedTime=null
+  4: mPid=2678, mWifiDisplayScanRequested=false, mWifiDisplayScanRequestedTime=null
+  5: mPid=2995, mWifiDisplayScanRequested=false, mWifiDisplayScanRequestedTime=null
+  6: mPid=3185, mWifiDisplayScanRequested=false, mWifiDisplayScanRequestedTime=null
+  7: mPid=3404, mWifiDisplayScanRequested=false, mWifiDisplayScanRequestedTime=null
+  8: mPid=3539, mWifiDisplayScanRequested=false, mWifiDisplayScanRequestedTime=null
+  9: mPid=4186, mWifiDisplayScanRequested=false, mWifiDisplayScanRequestedTime=null
+  10: mPid=8519, mWifiDisplayScanRequested=false, mWifiDisplayScanRequestedTime=null
+  11: mPid=9068, mWifiDisplayScanRequested=false, mWifiDisplayScanRequestedTime=null
+  12: mPid=15087, mWifiDisplayScanRequested=false, mWifiDisplayScanRequestedTime=null
+  13: mPid=16126, mWifiDisplayScanRequested=false, mWifiDisplayScanRequestedTime=null
+
+Display Power Controllers: size=1
+
+Display Power Controller:
+  mDisplayId=0
+  mLeadDisplayId=-1
+  mLightSensor={Sensor name="STK33512 Light", vendor="Sitronix", version=1, type=5, maxRange=60000.0, resolution=1.0, power=0.75, minDelay=200000}
+  mDisplayBrightnessFollowers={}
+
+Display Power Controller Locked State:
+  mDisplayReadyLocked=true
+  mPendingRequestLocked=policy=BRIGHT, useProximitySensor=false, screenBrightnessOverride=NaN, screenAutoBrightnessAdjustmentOverride=NaN, screenLowPowerBrightnessFactor=1.0, blockScreenOn=false, lowPowerMode=false, boostScreenBrightness=false, dozeScreenBrightness=NaN, dozeScreenState=UNKNOWN, autoBrightnessLowerLimit=-1.0, autoBrightnessUpperLimit=-1.0, forceSlowChange=false, maxBrightness=NaN, minBrightness=NaN, lastGoToSleepReason=4, proximityPositiveDebounce=-1, proximityNegativeDebounce=-1, coverClosed=false, coverType=2, brightnessLimitByCover=-1, FTAMode=false, batteryLevel = -1, lcdFlashMode= false, isOutdoorMode= false, screenBrightnessScaleFactor=1.0, forceLcdBacklightOffEnabled=false, batteryLevelCritical=false, isPowered=false, hbmBlock=false, freezeBrightnessMode=false, earlyWakeUp=false, dualScreenPolicy=-1, lastWakeUpReason=17, screenCurtainEnabled=false
+  mPendingRequestChangedLocked=false
+  mPendingUpdatePowerStateLocked=false
+
+Display Power Controller Configuration:
+  mScreenBrightnessDozeConfig=0.0
+  mScreenBrightnessDimConfig=0.02745098
+  mUseSoftwareAutoBrightnessConfig=true
+  mSkipScreenOnBrightnessRamp=false
+  mColorFadeFadesConfig=false
+  mColorFadeEnabled=true
+  mIsDisplayInternal=true
+  mCachedBrightnessInfo.brightness=0.6509804
+  mCachedBrightnessInfo.adjustedBrightness=0.6509804
+  mCachedBrightnessInfo.brightnessMin=0.003921569
+  mCachedBrightnessInfo.brightnessMax=1.0
+  mCachedBrightnessInfo.hbmMode=0
+  mCachedBrightnessInfo.hbmTransitionPoint=1.0
+  mCachedBrightnessInfo.brightnessMaxReason =0
+  mDisplayBlanksAfterDozeConfig=false
+  mBrightnessBucketsInDozeConfig=false
+  --SEC_PMS
+  AUTO_BRIGHTNESS_TYPE=5
+  USE_SEC_LONG_TERM_MODEL=false
+  USE_PERMISSIBLE_RATIO_FOR_LONGTERM_MODEL=true
+  extraDim mExtraDimStrength= -1
+  extraDim mExtraDimIsActive= false
+
+Display Power Controller Thread State:
+  mPowerRequest=policy=BRIGHT, useProximitySensor=false, screenBrightnessOverride=NaN, screenAutoBrightnessAdjustmentOverride=NaN, screenLowPowerBrightnessFactor=1.0, blockScreenOn=false, lowPowerMode=false, boostScreenBrightness=false, dozeScreenBrightness=NaN, dozeScreenState=UNKNOWN, autoBrightnessLowerLimit=-1.0, autoBrightnessUpperLimit=-1.0, forceSlowChange=false, maxBrightness=NaN, minBrightness=NaN, lastGoToSleepReason=4, proximityPositiveDebounce=-1, proximityNegativeDebounce=-1, coverClosed=false, coverType=2, brightnessLimitByCover=-1, FTAMode=false, batteryLevel = -1, lcdFlashMode= false, isOutdoorMode= false, screenBrightnessScaleFactor=1.0, forceLcdBacklightOffEnabled=false, batteryLevelCritical=false, isPowered=false, hbmBlock=false, freezeBrightnessMode=false, earlyWakeUp=false, dualScreenPolicy=-1, lastWakeUpReason=17, screenCurtainEnabled=false
+  mBrightnessReason=manual
+  mAppliedDimming=false
+  mAppliedLowPower=false
+  mAppliedThrottling=false
+  mDozing=false
+  mSkipRampState=RAMP_STATE_SKIP_NONE
+  mScreenOnBlockStartRealTime=1531768995
+  mScreenOffBlockStartRealTime=1531595106
+  mPendingScreenOnUnblocker=null
+  mPendingScreenOffUnblocker=null
+  mPendingScreenOff=false
+  mReportedToPolicy=REPORTED_TO_POLICY_SCREEN_ON
+  mIsRbcActive=false
+AutomaticBrightnessStrategy:
+  mDisplayId=0
+  mAutoBrightnessAdjustment=1.0
+  mPendingAutoBrightnessAdjustment=NaN
+  mTemporaryAutoBrightnessAdjustment=NaN
+  mShouldResetShortTermModel=false
+  mAppliedAutoBrightness=false
+  mAutoBrightnessAdjustmentChanged=false
+  mAppliedTemporaryAutoBrightnessAdjustment=false
+  mUseAutoBrightness=false
+  mWasShortTermModelActive=false
+  mAutoBrightnessAdjustmentReasonsFlags=0
+  mScreenBrightnessRampAnimator.isAnimating()=false
+  mColorFadeOnAnimator.isStarted()=false
+  mColorFadeOffAnimator.isStarted()=false
+
+Display Power State:
+  mStopped=false
+  mScreenState=ON
+  mScreenBrightness=0.6509804
+  mSdrScreenBrightness=0.6509804
+  mScreenReady=true
+  mScreenUpdatePending=false
+  mColorFadePrepared=false
+  mColorFadeLevel=1.0
+  mColorFadeReady=true
+  mColorFadeDrawPending=false
+
+Photonic Modulator State:
+  mPendingState=ON
+  mPendingBacklight=0.6509804
+  mPendingSdrBacklight=0.6509804
+  mStateChangeInProgress=false
+  mBacklightChangeInProgress=false
+
+Color Fade State:
+  mPrepared=false
+  mMode=3
+  mDisplayLayerStack=0
+  mDisplayWidth=1080
+  mDisplayHeight=2408
+  mSurfaceVisible=false
+  mSurfaceAlpha=0.0
+
+Automatic Brightness Controller Configuration:
+  mScreenBrightnessRangeMinimum=0(0.00)
+  mScreenBrightnessRangeMaximum=255(1.00)
+  mState=AUTO_BRIGHTNESS_DISABLED
+  mScreenBrightnessRangeMinimum=0.0
+  mScreenBrightnessRangeMaximum=1.0
+  mDozeScaleFactor=1.0
+  mInitialLightSensorRate=50
+  mNormalLightSensorRate=250
+  mLightSensorWarmUpTimeConfig=0
+  mBrighteningLightDebounceConfig=1000
+  mDarkeningLightDebounceConfig=2000
+  mResetAmbientLuxAfterWarmUpConfig=true
+  mAmbientLightHorizonLong=2500
+  mAmbientLightHorizonShort=600
+  mWeightingIntercept=2500
+  SEC_FEATURE_SUPPORT_HBM=true
+  HBM_LUX=3000
+
+Automatic Brightness Controller State:
+  mLightSensor={Sensor name="STK33512 Light", vendor="Sitronix", version=1, type=5, maxRange=60000.0, resolution=1.0, power=0.75, minDelay=200000}
+  mLightSensorCct={Sensor name="STK33512 Light CCT", vendor="Sitronix", version=1, type=65587, maxRange=60000.0, resolution=1.0, power=0.75, minDelay=200000}
+  mLightSensorEnabled=false
+  mLightSensorEnableTime=0 (619187910 ms ago)
+  mCurrentLightSensorRate=-1
+  mAmbientLux=500.0
+  mAmbientLuxValid=false
+  mLuxInjected=false
+  mPreThesholdLux=0.0
+  mPreThesholdBrightness=0.0
+  mAmbientBrighteningThreshold=0.0
+  mAmbientDarkeningThreshold=0.0
+  mScreenBrighteningThreshold=0.0
+  mScreenDarkeningThreshold=0.0
+  mLastObservedLux=0.0
+  mLastObservedLuxTime=0 (619187910 ms ago)
+  mRecentLightSamples=0
+  mAmbientLightRingBuffer=[]
+  mScreenAutoBrightness=NaN
+  mDisplayPolicy=BRIGHT
+  mShortTermModelTimeout(active)=600000
+  mShortTermModel=
+ mAnchor: -1.0
+ mBrightness: -1.0
+ mIsValid: false
+  mPausedShortTermModel=
+ mAnchor: -1.0
+ mBrightness: -1.0
+ mIsValid: false
+
+  mBrightnessAdjustmentSamplePending=false
+  mBrightnessAdjustmentSampleOldLux=0.0
+  mBrightnessAdjustmentSampleOldBrightness=0.0
+  mForegroundAppPackageName=null
+  mPendingForegroundAppPackageName=null
+  mForegroundAppCategory=-1
+  mPendingForegroundAppCategory=-1
+  Idle mode active=false
+  mUseLightSensorBlockingPrevention=false
+  mProximity=-1
+
+  mInteractiveMapper=
+SimpleMappingStrategy
+  mSpline=MonotoneCubicSpline{[(0.0, 0.027450982: 0.013235295), (8.0, 0.13333334: 0.011099441), (15.0, 0.19607845: 0.0070961723), (30.0, 0.27450982: 0.0017401638), (50.0, 0.28627452: 2.9328602E-4), (70.0, 0.29411766: 3.9215735E-4), (100.0, 0.3058824: 2.5490246E-4), (200.0, 0.3176471: 1.3725489E-4), (300.0, 0.33333337: 1.7647058E-4), (500.0, 0.37254906: 2.2549018E-4), (700.0, 0.42352945: 2.6470586E-4), (1000.0, 0.5058824: 2.647059E-4), (2000.0, 0.7607844: 2.470588E-4), (3000.0, 1.0: 2.1960784E-4), (4000.0, 1.2: 2.0000005E-4)]}
+  mMaxGamma=3.0
+  mAutoBrightnessAdjustment=0.0
+UserOffsetManager:
+
+  sDebugLogging: false
+
+  mAmbientBrightnessThresholds=
+HysteresisLevels
+  mHysteresisBrightSpline=MonotoneCubicSpline{[(0.0, 8.0: 7.75), (8.0, 70.0: 6.017857), (15.0, 100.0: 5.4761906), (30.0, 200.0: 5.833333), (50.0, 300.0: 0.0), (70.0, 300.0: 0.0), (100.0, 500.0: 4.333333), (200.0, 700.0: 2.5), (300.0, 1000.0: 4.0), (500.0, 2000.0: 0.0), (700.0, 2000.0: 0.0), (1000.0, 2000.0: 0.0), (2000.0, 3000.0: 1.0), (3000.0, 4000.0: 0.0), (4000.0, 4000.0: 0.0)]}
+  mHysteresisDarkSpline=MonotoneCubicSpline{[(0.0, 0.0: 0.0), (8.0, 0.0: 0.0), (15.0, 0.0: 0.0), (30.0, 8.0: 0.0), (50.0, 8.0: 0.0), (70.0, 30.0: 0.0), (100.0, 30.0: 0.0), (200.0, 50.0: 0.0), (300.0, 50.0: 0.0), (500.0, 70.0: 0.125), (700.0, 100.0: 0.24166667), (1000.0, 200.0: 0.29871562), (2000.0, 500.0: 0.8489812), (3000.0, 2000.0: 1.25), (4000.0, 3000.0: 1.0)]}
+  mAmbientBrightnessThresholdsIdle=
+HysteresisLevels
+  mHysteresisBrightSpline=MonotoneCubicSpline{[(0.0, 8.0: 7.75), (8.0, 70.0: 6.017857), (15.0, 100.0: 5.4761906), (30.0, 200.0: 5.833333), (50.0, 300.0: 0.0), (70.0, 300.0: 0.0), (100.0, 500.0: 4.333333), (200.0, 700.0: 2.5), (300.0, 1000.0: 4.0), (500.0, 2000.0: 0.0), (700.0, 2000.0: 0.0), (1000.0, 2000.0: 0.0), (2000.0, 3000.0: 1.0), (3000.0, 4000.0: 0.0), (4000.0, 4000.0: 0.0)]}
+  mHysteresisDarkSpline=MonotoneCubicSpline{[(0.0, 0.0: 0.0), (8.0, 0.0: 0.0), (15.0, 0.0: 0.0), (30.0, 8.0: 0.0), (50.0, 8.0: 0.0), (70.0, 30.0: 0.0), (100.0, 30.0: 0.0), (200.0, 50.0: 0.0), (300.0, 50.0: 0.0), (500.0, 70.0: 0.125), (700.0, 100.0: 0.24166667), (1000.0, 200.0: 0.29871562), (2000.0, 500.0: 0.8489812), (3000.0, 2000.0: 1.25), (4000.0, 3000.0: 1.0)]}
+Automatic Brightness Adjustments Last 100 Events: 
+  2026-12-01 05:31:11 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.4627451, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 05:35:49 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.4627451, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 05:35:51 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.5803922, initBrt=0.4627451, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=temporary, autoBrightness=false, strategy=TemporaryBrightnessStrategy
+  2026-12-01 05:35:51 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.5803922(user_set), initBrt=0.5803922, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=user_set , reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 05:35:52 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.5803922, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 05:37:17 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.5803922, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 05:37:19 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.5882353, initBrt=0.5803922, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=temporary, autoBrightness=false, strategy=TemporaryBrightnessStrategy
+  2026-12-01 05:37:19 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.6431373(user_set), initBrt=0.5882353, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=user_set , reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 05:37:20 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.69803923, initBrt=0.6431373, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=temporary, autoBrightness=false, strategy=TemporaryBrightnessStrategy
+  2026-12-01 05:37:20 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.69803923(user_set), initBrt=0.69803923, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=user_set , reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 05:37:22 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.69803923, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 05:41:32 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.69803923, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 05:42:06 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.69803923, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 05:42:07 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.69803923, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 05:42:09 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.69803923, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 05:42:58 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.69803923, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 05:43:53 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.69803923, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 05:44:06 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.69803923, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 05:44:10 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.69803923, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 05:44:12 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.69803923, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 05:44:23 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.69803923, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 05:44:40 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.69803923, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 05:45:04 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.69803923, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 05:56:36 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.69803923, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 05:56:41 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.69803923, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 05:57:17 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.69803923, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 05:57:22 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.69803923, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 05:57:29 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.69803923, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 05:57:34 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.69803923, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 05:57:53 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.69803923, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 05:57:58 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.69803923, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 06:00:42 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.69803923, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 06:00:47 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.69803923, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 06:00:49 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.69803923, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 06:00:54 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.8, initBrt=0.69803923, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=temporary, autoBrightness=false, strategy=TemporaryBrightnessStrategy
+  2026-12-01 06:00:54 - BrightnessEvent: disp=0, physDisp=local:0, brt=1.0(user_set), initBrt=0.8, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=user_set , reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 06:01:11 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=1.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 06:01:16 - BrightnessEvent: disp=0, physDisp=local:0, brt=1.0, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 06:01:17 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=1.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 06:01:41 - BrightnessEvent: disp=0, physDisp=local:0, brt=1.0, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 06:01:44 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=1.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 06:01:44 - BrightnessEvent: disp=0, physDisp=local:0, brt=1.0, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 06:01:49 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=1.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 06:02:02 - BrightnessEvent: disp=0, physDisp=local:0, brt=1.0, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 06:02:07 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=1.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 06:02:10 - BrightnessEvent: disp=0, physDisp=local:0, brt=1.0, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 06:02:49 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=1.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 06:08:50 - BrightnessEvent: disp=0, physDisp=local:0, brt=1.0, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 06:08:52 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=1.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 06:10:58 - BrightnessEvent: disp=0, physDisp=local:0, brt=1.0, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 06:11:15 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=1.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 06:12:20 - BrightnessEvent: disp=0, physDisp=local:0, brt=1.0, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 06:12:25 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=1.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 06:13:20 - BrightnessEvent: disp=0, physDisp=local:0, brt=1.0, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 06:13:31 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=1.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 06:25:35 - BrightnessEvent: disp=0, physDisp=local:0, brt=1.0, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 06:25:37 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.5411765, initBrt=1.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=temporary, autoBrightness=false, strategy=TemporaryBrightnessStrategy
+  2026-12-01 06:25:37 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.5411765(user_set), initBrt=0.5411765, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=user_set , reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 06:25:38 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.6509804, initBrt=0.5411765, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=temporary, autoBrightness=false, strategy=TemporaryBrightnessStrategy
+  2026-12-01 06:25:38 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.6509804(user_set), initBrt=0.6509804, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=user_set , reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 06:28:02 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.6509804, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 06:33:04 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.6509804, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 06:33:06 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.6509804, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 06:34:58 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.6509804, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 06:35:04 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.6509804, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 07:04:22 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.6509804, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 07:04:27 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.6509804, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 07:16:14 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.6509804, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 07:16:25 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.6509804, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 07:17:32 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.6509804, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 07:17:33 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.6509804, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 07:18:18 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.6509804, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 07:18:26 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.6509804, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 07:18:38 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.6509804, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 07:18:47 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.6509804, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 07:24:18 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.6509804, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 07:30:31 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.6509804, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 07:35:04 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.6509804, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 07:35:12 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.6509804, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 07:35:59 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.6509804, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 07:36:26 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.6509804, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 07:37:42 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.6509804, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 07:37:47 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.6509804, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 07:39:46 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=last_target, autoBrightness=false, strategy=DozeBrightnessStrategy
+  2026-12-01 07:39:56 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 07:54:16 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=last_target, autoBrightness=false, strategy=DozeBrightnessStrategy
+  2026-12-01 07:54:26 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 07:55:57 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.6509804, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 07:56:06 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.6509804, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 07:59:13 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.6509804, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 07:59:14 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.6509804, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 08:00:06 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.6509804, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 08:00:10 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.6509804, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 08:01:48 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.6509804, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 08:09:22 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.6509804, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 08:12:51 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.6509804, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 08:44:02 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.6509804, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 08:44:02 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.6509804, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+  2026-12-01 08:48:23 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.003921569, initBrt=0.6509804, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+  2026-12-01 08:51:17 - BrightnessEvent: disp=0, physDisp=local:0, brt=0.6509804, initBrt=0.003921569, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy
+No Reduce Bright Colors Adjustments
+HighBrightnessModeController:
+  mBrightness=0.6509804
+  mUnthrottledBrightness=0.6509804
+  mThrottlingReason=none
+  mCurrentMin=0.003921569
+  mCurrentMax=1.0
+  mHbmMode=off
+  mHbmStatsState=HBM_OFF
+  mHbmData=HBM{minLux: 3000.0, transition: 1.0, timeWindow: 0ms, timeMax: 0ms, timeMin: 0ms, allowInLowPowerMode: true, minimumHdrPercentOfScreen: 0.5} 
+  mAmbientLux=0.0 (old/invalid)
+  mIsInAllowedAmbientRange=false
+  mIsAutoBrightnessEnabled=false
+  mIsAutoBrightnessOffByState=false
+  mIsHdrLayerPresent=false
+  mBrightnessMin=0.003921569
+  mBrightnessMax=1.2
+  remainingTime=0
+  mIsTimeAvailable= true
+  mRunningStartTimeMillis=-1 (619187930 ms ago)
+  mIsBlockedByLowPowerMode=false
+  width*height=1080*2408
+  mEvents=
+BrightnessThrottler:
+  mThermalBrightnessThrottlingDataId=default
+  mThermalThrottlingData=null
+  mUniqueDisplayId=local:0
+  mThrottlingStatus=-1
+  mBrightnessCap=1.0
+  mBrightnessMaxReason=none
+  mDdcThermalThrottlingDataMap={}
+  mThermalBrightnessThrottlingDataOverride={}
+  mThermalBrightnessThrottlingDataString=null
+  SkinThermalStatusObserver:
+    mStarted: false
+    ThermalService not available
+
+
+WakelockController State:
+  mDisplayId=0
+  mUnfinishedBusiness=false
+  mOnStateChangePending=false
+  mOnProximityPositiveMessages=false
+  mOnProximityNegativeMessages=false
+  mIsRefreshRateRequested=false
+  mIsEarlyWakeUpRequested=false
+
+
+DisplayBrightnessController:
+  mDisplayId=: 0
+  mScreenBrightnessDefault=0.5019608
+  mPersistBrightnessNitsForDefaultDisplay=false
+  mPendingScreenBrightness=NaN
+  mCurrentScreenBrightness=0.6509804
+  mLastUserSetScreenBrightness=0.6509804
+  Last selected DisplayBrightnessStrategy= InvalidBrightnessStrategy
+
+DisplayBrightnessStrategySelector:
+  mDisplayId= 0
+  mOldBrightnessStrategyName= InvalidBrightnessStrategy
+  mAllowAutoBrightnessWhileDozingConfig= false
+TemporaryBrightnessStrategy:
+  mTemporaryScreenBrightness:NaN
+
+
+DisplayStateController:
+  mPerformScreenOffTransition:false
+
+DisplayPowerProximityStateController:
+  mPendingWaitForNegativeProximityLocked=false
+  mDisplayId=0
+  mWaitingForNegativeProximity=false
+  mIgnoreProximityUntilChanged=false
+  mProximitySensor={Sensor name="STK33512 Proximity", vendor="Sitronix", version=1000, type=8, maxRange=8.0, resolution=1.0, power=0.75, minDelay=0}
+  mProximitySensorEnabled=false
+  mProximityThreshold=5.0
+  mProximity=Unknown
+  mPendingProximity=Unknown
+  mPendingProximityDebounceTime=-1 (619187934 ms ago)
+  mScreenOffBecauseOfProximity=false
+  mSkipRampBecauseOfProximityChangeToNegative=false
+  mLastBrightnessConfigurationTime=0
+  mPendingForceUpdateAb=false
+  SEC_FEATURE_EARLY_WAKEUP=true
+
+[ew] EarlyWakeUpManager:
+  mAppliedLocked=false
+  mEarlyLightSensorEnabled=false
+  mEarlyDisplayEnabled=false
+  mLastEnableRequestedTime=616932145
+  now=619187934
+  mHoldingSuspendBlocker=false
+    mEarlyLightSensorReadyLocked=true
+    mEarlyDisplayReadyLocked=true
+
+  USE_LONG_RAMP_RATE_FOR_NON_HBM=true
+  SEC_FEATURE_BRIGHTNESS_CONTROL_BY_EXTRA_DIM=false
+
+PersistentDataStore
+  mLoaded=true
+  mDirty=false
+  RememberedWifiDisplays:
+  DisplayStates:
+    0: local:0
+      ColorMode=0
+      BrightnessValue=0.6509804
+      DisplayBrightnessConfigurations: 
+  
+
+ dumpSetBrightnessConfiguration_1
+  
+
+ dumpSetBrightnessConfiguration_2
+      Resolution=0 0
+      RefreshRate=0.0
+  StableDeviceValues:
+      StableDisplayWidth=1080
+      StableDisplayHeight=2408
+  GlobalBrightnessConfigurations:
+  
+
+ dumpSetBrightnessConfiguration_1
+  
+
+ dumpSetBrightnessConfiguration_2
+  mBrightnessNitsForDefaultDisplay=-1.0
+
+mDisplayBrightnessListeners: size=1
+  com.android.server.display.mode.RefreshRateModeManager$$ExternalSyntheticLambda1@6e13ce6
+
+mDisplayStateListenerInfo: size=3
+  com.samsung.android.hardware.secinputdev.external.DisplayStateListenerWrapper$1@da05458
+  com.android.server.display.mode.RefreshRateModeManager$1@e593227
+  com.android.server.biometrics.sensors.fingerprint.SemBiometricDisplayStateMonitor@9a2f01a
+VRR request about brightness animation:
+  mBrightnessAnimStarted=false
+  mBrightnessAnimRefreshRateToken={ RefreshRateToken[->PassiveModeToken:BrightnessAnim, acquire at 544776902 (74411037 ms ago)}
+
+Display Window Policy Controllers: size=0
+
+BrightnessTracker state:
+  mStarted=false
+  mLightSensor=null
+  mLastBatteryLevel=NaN
+  mLastBrightness=-1.0
+  mEventsDirty=false
+  mEvents.size=0
+  mWriteBrightnessTrackerStateScheduled=false
+  mSensorRegistered=false
+  mColorSamplingEnabled=false
+  mNoFramesToSample=0
+  mFrameRate=0.0
+
+DisplayModeDirector
+  mSupportedModesByDisplay:
+    0 -> [{id=1, width=1080, height=2408, fps=60.000004, alternativeRefreshRates=[], supportedHdrTypes=[]}]
+  mDefaultModeByDisplay:
+    0 -> {id=1, width=1080, height=2408, fps=60.000004, alternativeRefreshRates=[], supportedHdrTypes=[]}
+  mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS
+  mAlwaysRespectAppRequest: false
+  SettingsObserver
+    mDefaultRefreshRate: 0.0
+    mDefaultPeakRefreshRate: 120.0
+  AppRequestObserver
+    mAppRequestedModeByDisplay:
+    mAppPreferredRefreshRateRangeByDisplay:
+  BrightnessObserver
+    mAmbientLux: -1.0
+    mBrightness: 128
+    mDefaultDisplayState: 2
+    mLowPowerModeEnabled: false
+    mRefreshRateChangeable: false
+    mShouldObserveDisplayLowChange: false
+    mShouldObserveAmbientLowChange: true
+    mRefreshRateInLowZone: 0
+    mShouldObserveDisplayHighChange: false
+    mShouldObserveAmbientHighChange: false
+    mRefreshRateInHighZone: 0
+    mRegisteredLightSensor: null
+    mLightSensor: {Sensor name="STK33512 Light", vendor="Sitronix", version=1, type=5, maxRange=60000.0, resolution=1.0, power=0.75, minDelay=200000}
+    mLightSensorName: 
+    mLightSensorType: 
+    mLastSensorData: 0.0
+    mTimestamp: 1970-01-01 02:00:00.000
+  DisplayModeDirector
+    mLoggingEnabled=false
+    mHorizon=10000
+    mBuffer=[]
+    mIntercept=10.0
+  UdfpsObserver
+    mUdfpsRefreshRateEnabled: 
+    mAuthenticationPossible: 
+   HbmObserver
+     mHbmMode: {}
+     mRefreshRateInHbmSunlight: 0
+     mRefreshRateInHbmHdr: 0
+  RefreshRateModeManager
+    mRefreshRateModeByDisplayToken
+      DisplayToken: null
+        ControllerType: NullController
+        RefreshRateMode: -1
+      DisplayToken: android.os.BinderProxy@4b5c901
+        ControllerType: SeamlessController
+        RefreshRateMode: REFRESH_RATE_MODE_NORMAL
+        RefreshRateConfigs
+          HFR_DEFAULT_REFRESH_RATE: 120
+          HFR_MODE: 2
+          HFR_SUPPORTED_REFRESH_RATE: 60,120
+          HFR_SUPPORTED_REFRESH_RATE_NS: 
+          SEAMLESS_BRT: 89,91
+          SEAMLESS_LUX: 200,2500
+
+DisplayModeDirector History
+#25 << 12-01 11:28:33.870 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (0.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#24 << 12-01 11:28:28.431 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (60.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+    0:
+      PRIORITY_APP_REQUEST_RENDER_FRAME_RATE_RANGE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#23 << 12-01 11:28:09.181 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (0.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#22 << 12-01 11:27:57.221 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (60.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+    0:
+      PRIORITY_APP_REQUEST_RENDER_FRAME_RATE_RANGE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#21 << 12-01 11:27:32.278 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (0.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#20 << 12-01 11:27:20.053 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (60.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+    0:
+      PRIORITY_APP_REQUEST_RENDER_FRAME_RATE_RANGE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#19 << 12-01 11:24:07.560 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (0.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#18 << 12-01 11:24:02.630 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (60.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+    0:
+      PRIORITY_APP_REQUEST_RENDER_FRAME_RATE_RANGE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#17 << 12-01 11:23:28.231 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (0.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#16 << 12-01 11:23:13.097 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (60.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+    0:
+      PRIORITY_APP_REQUEST_RENDER_FRAME_RATE_RANGE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#15 << 12-01 11:22:02.749 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (0.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#14 << 12-01 11:19:17.836 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (60.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+    0:
+      PRIORITY_APP_REQUEST_RENDER_FRAME_RATE_RANGE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#13 << 12-01 11:18:40.471 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (0.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#12 << 12-01 11:18:37.414 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (60.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+    0:
+      PRIORITY_APP_REQUEST_RENDER_FRAME_RATE_RANGE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#11 << 12-01 11:18:29.515 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (0.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#10 << 12-01 11:18:00.591 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (60.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+    0:
+      PRIORITY_APP_REQUEST_RENDER_FRAME_RATE_RANGE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#9 << 12-01 11:17:59.076 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (0.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#8 << 12-01 11:17:56.752 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (60.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+    0:
+      PRIORITY_APP_REQUEST_RENDER_FRAME_RATE_RANGE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#7 << 12-01 11:17:42.528 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (0.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#6 << 12-01 11:17:38.253 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (60.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+    0:
+      PRIORITY_APP_REQUEST_RENDER_FRAME_RATE_RANGE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#5 << 12-01 11:17:38.131 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (0.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#4 << 12-01 11:17:34.592 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (60.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+    0:
+      PRIORITY_APP_REQUEST_RENDER_FRAME_RATE_RANGE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#3 << 12-01 11:17:31.661 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (0.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#2 << 12-01 11:17:25.668 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (60.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+    0:
+      PRIORITY_APP_REQUEST_RENDER_FRAME_RATE_RANGE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+#1 << 12-01 11:17:23.720 >>
+ [RefreshRateModeManager] Schedule to change allowedModes=baseModeId=1 allowGroupSwitching=false primary=physical: (60.000004 60.000004) render:  (60.0 60.0) appRequest=physical: (60.0 60.0) render:  (0.0 60.0), displayToken=android.os.BinderProxy@4b5c901  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+
+ mModeSwitchingType: SWITCHING_TYPE_WITHIN_GROUPS mAlwaysRespectAppRequest: false
+ Current Mode mReportedRefreshRateMode(toSurfaceFlinger)=REFRESH_RATE_MODE_SEAMLESS, mRefreshRateMode(fromSettings)=REFRESH_RATE_MODE_NORMAL
+ BrightnessState mPassive=false, PassiveModeToken=false, mBrightness=166, mAmbientLux=-1.0
+
+RefreshRateToken History
+  RefreshRateTokens:[]
+#15 << 11-30 17:04:25.922 >>
+ [RefreshRateTokenController] Removing refreshRateToken={ RefreshRateToken[->PassiveModeToken:PowerUI, acquire at 599544106 (301 ms ago)}, caller=com.android.server.display.mode.RefreshRateTokenController$$ExternalSyntheticLambda0.accept:0 com.android.server.display.mode.RefreshRateToken.remove:68 com.android.server.display.mode.RefreshRateToken.release:58 com.samsung.android.hardware.display.IRefreshRateToken$Stub.onTransact:84 android.os.Binder.execTransactInternal:1380 
+
+#14 << 11-30 17:04:25.624 >>
+ [RefreshRateTokenController] Adding refreshRateToken={ RefreshRateToken[->PassiveModeToken:PowerUI, acquire at 599544106 (4 ms ago)}, caller=com.android.server.display.mode.RefreshRateController.createPassiveModeToken:472 com.android.server.display.DisplayManagerService$BinderService.acquirePassiveModeToken:6621 android.hardware.display.IDisplayManager$Stub.onTransact:1642 android.os.Binder.execTransactInternal:1380 android.os.Binder.execTransact:1311 
+
+#13 << 11-30 16:18:01.144 >>
+ [RefreshRateTokenController] Removing refreshRateToken={ RefreshRateToken[->PassiveModeToken:PowerUI, acquire at 597847715 (292 ms ago)}, caller=com.android.server.display.mode.RefreshRateTokenController$$ExternalSyntheticLambda0.accept:0 com.android.server.display.mode.RefreshRateToken.remove:68 com.android.server.display.mode.RefreshRateToken.release:58 com.samsung.android.hardware.display.IRefreshRateToken$Stub.onTransact:84 android.os.Binder.execTransactInternal:1380 
+
+#12 << 11-30 16:18:00.862 >>
+ [RefreshRateTokenController] Adding refreshRateToken={ RefreshRateToken[->PassiveModeToken:PowerUI, acquire at 597847715 (6 ms ago)}, caller=com.android.server.display.mode.RefreshRateController.createPassiveModeToken:472 com.android.server.display.DisplayManagerService$BinderService.acquirePassiveModeToken:6621 android.hardware.display.IDisplayManager$Stub.onTransact:1642 android.os.Binder.execTransactInternal:1380 android.os.Binder.execTransact:1311 
+
+#11 << 11-30 11:41:14.392 >>
+ [RefreshRateTokenController] Removing refreshRateToken={ RefreshRateToken[->PassiveModeToken:PowerUI, acquire at 586127802 (1118 ms ago)}, caller=com.android.server.display.mode.RefreshRateTokenController$$ExternalSyntheticLambda0.accept:0 com.android.server.display.mode.RefreshRateToken.remove:68 com.android.server.display.mode.RefreshRateToken.release:58 com.samsung.android.hardware.display.IRefreshRateToken$Stub.onTransact:84 android.os.Binder.execTransactInternal:1380 
+
+#10 << 11-30 11:41:13.281 >>
+ [RefreshRateTokenController] Adding refreshRateToken={ RefreshRateToken[->PassiveModeToken:PowerUI, acquire at 586127802 (4 ms ago)}, caller=com.android.server.display.mode.RefreshRateController.createPassiveModeToken:472 com.android.server.display.DisplayManagerService$BinderService.acquirePassiveModeToken:6621 android.hardware.display.IDisplayManager$Stub.onTransact:1642 android.os.Binder.execTransactInternal:1380 android.os.Binder.execTransact:1311 
+
+#9 << 11-29 15:34:17.147 >>
+ [RefreshRateTokenController] Removing refreshRateToken={ RefreshRateToken[->PassiveModeToken:PowerUI, acquire at 563345997 (262 ms ago)}, caller=com.android.server.display.mode.RefreshRateTokenController$$ExternalSyntheticLambda0.accept:0 com.android.server.display.mode.RefreshRateToken.remove:68 com.android.server.display.mode.RefreshRateToken.release:58 com.samsung.android.hardware.display.IRefreshRateToken$Stub.onTransact:84 android.os.Binder.execTransactInternal:1380 
+
+#8 << 11-29 15:34:16.891 >>
+ [RefreshRateTokenController] Adding refreshRateToken={ RefreshRateToken[->PassiveModeToken:PowerUI, acquire at 563345997 (4 ms ago)}, caller=com.android.server.display.mode.RefreshRateController.createPassiveModeToken:472 com.android.server.display.DisplayManagerService$BinderService.acquirePassiveModeToken:6621 android.hardware.display.IDisplayManager$Stub.onTransact:1642 android.os.Binder.execTransactInternal:1380 android.os.Binder.execTransact:1311 
+
+#7 << 11-29 08:35:18.233 >>
+ [RefreshRateTokenController] Removing refreshRateToken={ RefreshRateToken[->PassiveModeToken:PowerUI, acquire at 556606434 (362 ms ago)}, caller=com.android.server.display.mode.RefreshRateTokenController$$ExternalSyntheticLambda0.accept:0 com.android.server.display.mode.RefreshRateToken.remove:68 com.android.server.display.mode.RefreshRateToken.release:58 com.samsung.android.hardware.display.IRefreshRateToken$Stub.onTransact:84 android.os.Binder.execTransactInternal:1380 
+
+#6 << 11-29 08:35:17.873 >>
+ [RefreshRateTokenController] Adding refreshRateToken={ RefreshRateToken[->PassiveModeToken:PowerUI, acquire at 556606434 (2 ms ago)}, caller=com.android.server.display.mode.RefreshRateController.createPassiveModeToken:472 com.android.server.display.DisplayManagerService$BinderService.acquirePassiveModeToken:6621 android.hardware.display.IDisplayManager$Stub.onTransact:1642 android.os.Binder.execTransactInternal:1380 android.os.Binder.execTransact:1311 
+
+#5 << 11-28 21:21:12.201 >>
+ [RefreshRateTokenController] Removing refreshRateToken={ RefreshRateToken[->PassiveModeToken:PowerUI, acquire at 545448784 (332 ms ago)}, caller=com.android.server.display.mode.RefreshRateTokenController$$ExternalSyntheticLambda0.accept:0 com.android.server.display.mode.RefreshRateToken.remove:68 com.android.server.display.mode.RefreshRateToken.release:58 com.samsung.android.hardware.display.IRefreshRateToken$Stub.onTransact:84 android.os.Binder.execTransactInternal:1380 
+
+#4 << 11-28 21:21:11.874 >>
+ [RefreshRateTokenController] Adding refreshRateToken={ RefreshRateToken[->PassiveModeToken:PowerUI, acquire at 545448784 (2 ms ago)}, caller=com.android.server.display.mode.RefreshRateController.createPassiveModeToken:472 com.android.server.display.DisplayManagerService$BinderService.acquirePassiveModeToken:6621 android.hardware.display.IDisplayManager$Stub.onTransact:1642 android.os.Binder.execTransactInternal:1380 android.os.Binder.execTransact:1311 
+
+#3 << 11-28 20:57:11.343 >>
+ [RefreshRateTokenController] Removing refreshRateToken={ RefreshRateToken[->PassiveModeToken:BrightnessAnim, acquire at 544776902 (822 ms ago)}, caller=com.android.server.display.mode.RefreshRateTokenController$$ExternalSyntheticLambda0.accept:0 com.android.server.display.mode.RefreshRateToken.remove:68 com.android.server.display.mode.RefreshRateToken.release:58 com.android.server.display.DisplayManagerService.handleBrightnessAnimation:4421 com.android.server.display.DisplayManagerService.$r8$lambda$2RyRH5E_uYHZSVYe8ZPcVOWl3Ig:0 
+
+#2 << 11-28 20:57:10.562 >>
+ [RefreshRateTokenController] Adding refreshRateToken={ RefreshRateToken[->PassiveModeToken:BrightnessAnim, acquire at 544776902 (6 ms ago)}, caller=com.android.server.display.mode.RefreshRateController.createPassiveModeToken:472 com.android.server.display.DisplayManagerService.handleBrightnessAnimation:4409 com.android.server.display.DisplayManagerService.$r8$lambda$2RyRH5E_uYHZSVYe8ZPcVOWl3Ig:0 com.android.server.display.DisplayManagerService$$ExternalSyntheticLambda23.accept:0 com.android.server.display.DisplayPowerController2.animateScreenBrightness:3111 
+
+#1 << 11-28 17:02:33.133 >>
+ [RefreshRateTokenController] Removing refreshRateToken={ RefreshRateToken[->PassiveModeToken:PowerUI, acquire at 539668380 (250 ms ago)}, caller=com.android.server.display.mode.RefreshRateTokenController$$ExternalSyntheticLambda0.accept:0 com.android.server.display.mode.RefreshRateToken.remove:68 com.android.server.display.mode.RefreshRateToken.release:58 com.samsung.android.hardware.display.IRefreshRateToken$Stub.onTransact:84 android.os.Binder.execTransactInternal:1380 
+
+  mVotesByDisplay:
+    -1:
+      PRIORITY_REFRESH_RATE_MODE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (60.0 60.0) render:  (0.0 Infinity), disableRefreshRateSwitching: true, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_PEAK_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (0.0 60.0), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+      PRIORITY_USER_SETTING_MIN_RENDER_FRAME_RATE -> Vote: {width: -1, height: -1, refreshRateRanges: physical: (0.0 Infinity) render:  (60.0 Infinity), disableRefreshRateSwitching: false, appRequestBaseModeRefreshRate: 0.0}
+  SensorObserver
+    mIsProxActive=false
+    mDozeStateByDisplay:
+      0 -> false
+BrightnessSynchronizer
+  mLatestIntBrightness=76
+  mLatestFloatBrightness=0.29803923
+  mCurrentUpdate=null
+  mPendingUpdate=null

@@ -1,0 +1,368 @@
+com.google.android.networkstack.tethering
+[x] com.google.android.networkstack.tethering.overlay
+
+com.david42069.dualboothelper
+--- android:SemWT_com.david42069.dualboothelper
+
+com.samsung.android.app.galaxyfinder
+--- android:SemWT_com.samsung.android.app.galaxyfinder
+
+com.samsung.android.app.aodservice
+[x] android:SemWT_com.samsung.android.app.aodservice
+
+com.samsung.android.calendar
+--- android:SemWT_com.samsung.android.calendar
+
+com.google.android.cellbroadcastservice
+[x] com.google.android.overlay.modules.cellbroadcastservice
+
+com.android.providers.media
+--- android:SemWT_com.android.providers.media
+
+com.samsung.android.smartmirroring
+[x] com.samsung.android.smartmirroring.en
+[x] android:SemWT_com.samsung.android.smartmirroring
+
+com.sec.android.app.safetyassurance
+--- android:SemWT_com.sec.android.app.safetyassurance
+
+com.samsung.android.incallui
+[x] com.samsung.android.incallui.en
+[x] android:SemWT_com.samsung.android.incallui
+
+com.samsung.android.service.tagservice
+[x] android:SemWT_com.samsung.android.service.tagservice
+
+com.samsung.font
+--- android:SemWT_com.samsung.font
+
+com.samsung.android.easysetup
+[x] android:SemWT_com.samsung.android.easysetup
+
+com.samsung.android.vtcamerasettings
+--- android:SemWT_com.samsung.android.vtcamerasettings
+
+com.samsung.osmnuui
+--- android:SemWT_com.samsung.osmnuui
+
+com.samsung.android.mdx.quickboard
+[x] com.samsung.android.mdx.quickboard.en
+[x] android:SemWT_com.samsung.android.mdx.quickboard
+
+com.sec.android.app.voicenote
+[x] android:SemWT_com.sec.android.app.voicenote
+
+com.samsung.android.inputshare
+[x] android:SemWT_com.samsung.android.inputshare
+
+com.samsung.android.accessibility.talkback
+--- android:SemWT_com.samsung.android.accessibility.talkback
+
+com.sec.sesl.tester
+--- android:SemWT_com.sec.sesl.tester
+
+com.sec.android.app.desktoplauncher
+[x] com.sec.android.app.desktoplauncher.en
+[x] android:SemWT_com.sec.android.app.desktoplauncher
+
+com.sec.android.daemonapp
+[x] android:SemWT_com.sec.android.daemonapp
+
+com.samsung.android.secsoundpicker
+[x] com.samsung.android.secsoundpicker.en
+[x] android:SemWT_com.samsung.android.secsoundpicker
+
+com.sec.android.app.soundalive
+[x] com.sec.android.app.soundalive.en
+[x] android:SemWT_com.sec.android.app.soundalive
+
+com.samsung.android.knox.containeragent
+--- android:SemWT_com.samsung.android.knox.containeragent
+
+android
+[x] android.auto_generated_rro_vendor__
+[x] com.google.android.overlay.modules.captiveportallogin.forframework
+[x] com.google.android.overlay.gmsconfig.asi
+[x] com.google.android.overlay.gmsconfig.common
+[x] com.google.android.overlay.gmsconfig.gsa
+[x] com.google.android.overlay.gmsconfig.geotz
+--- com.google.android.overlay.gmsconfig.photos
+[x] com.google.android.overlay.gmsconfig.searchselector
+[x] com.google.android.overlay.modules.ext.services
+[x] com.google.android.overlay.modules.permissioncontroller.forframework
+[x] com.google.android.overlay.modules.modulemetadata.forframework
+[x] android.auto_generated_rro_product__
+[x] com.samsung.android.smartface.overlay
+[ ] com.android.internal.display.cutout.emulation.corner
+[ ] com.android.internal.display.cutout.emulation.double
+[ ] com.android.internal.systemui.navbar.gestural_wide_back
+[ ] com.android.internal.systemui.onehanded.gestural
+[ ] com.samsung.internal.systemui.navbar.sec_gestural
+[ ] com.android.internal.display.cutout.emulation.hole
+[ ] com.android.internal.display.cutout.emulation.tall
+[ ] com.android.internal.systemui.navbar.threebutton
+[ ] com.samsung.internal.systemui.navbar.sec_gestural_no_hint
+[ ] com.android.internal.systemui.navbar.gestural_extra_wide_back
+[ ] com.android.theme.font.notoserifsource
+[ ] com.android.internal.display.cutout.emulation.waterfall
+[ ] com.android.internal.systemui.navbar.transparent
+[ ] com.android.role.notes.enabled
+[x] com.samsung.internal.systemui.navbar.gestural_no_hint
+[ ] com.android.internal.systemui.navbar.gestural
+[ ] com.android.internal.systemui.navbar.gestural_narrow_back
+[x] android:SemWT_MonetPalette
+[x] android:SemWT_G_MonetPalette
+[x] android:SemWT_android
+[x] com.android.systemui:dynamic
+
+com.samsung.android.messaging
+[x] android:SemWT_com.samsung.android.messaging
+
+com.samsung.android.app.tips
+--- android:SemWT_com.samsung.android.app.tips
+
+com.example.oneuicamera
+--- android:SemWT_com.example.oneuicamera
+
+com.samsung.android.app.telephonyui
+[x] android:SemWT_com.samsung.android.app.telephonyui
+
+com.android.settings.intelligence
+[x] android:SemWT_com.android.settings.intelligence
+
+com.samsung.android.privacydashboard
+[x] android:SemWT_com.samsung.android.privacydashboard
+
+com.google.android.permissioncontroller
+[x] com.google.android.overlay.modules.permissioncontroller
+
+com.samsung.android.tadownloader
+--- android:SemWT_com.samsung.android.tadownloader
+
+com.sec.android.gallery3d
+[x] android:SemWT_com.sec.android.gallery3d
+
+com.samsung.accessibility
+[x] android:SemWT_com.samsung.accessibility
+
+com.samsung.knox.securefolder
+[x] android:SemWT_com.samsung.knox.securefolder
+
+com.samsung.android.app.contacts
+[x] android:SemWT_com.samsung.android.app.contacts
+
+com.samsung.android.service.peoplestripe
+[x] android:SemWT_com.samsung.android.service.peoplestripe
+
+com.samsung.android.da.daagent
+[x] android:SemWT_com.samsung.android.da.daagent
+
+com.samsung.android.app.reminder
+--- android:SemWT_com.samsung.android.app.reminder
+
+com.samsung.android.app.smartcapture
+[x] com.samsung.android.app.smartcapture.en
+[x] android:SemWT_com.samsung.android.app.smartcapture
+
+com.sec.android.desktopmode.uiservice
+[x] com.sec.android.desktopmode.uiservice.en
+[x] android:SemWT_com.sec.android.desktopmode.uiservice
+
+com.samsung.android.app.taskedge
+--- android:SemWT_com.samsung.android.app.taskedge
+
+com.samsung.android.dynamiclock
+[x] android:SemWT_com.samsung.android.dynamiclock
+
+com.sec.android.app.clockpackage
+[x] android:SemWT_com.sec.android.app.clockpackage
+
+com.samsung.android.mdecservice
+[x] com.samsung.android.mdecservice.en
+[x] android:SemWT_com.samsung.android.mdecservice
+
+com.google.android.networkstack
+[x] com.samsung.android.networkstack
+[ ] com.samsung.android.wcmurlsnetworkstack
+
+com.samsung.android.opencalendar
+--- android:SemWT_com.samsung.android.opencalendar
+
+com.google.android.gms
+[x] com.sec.android.app.qsfastpairoverlay
+
+com.android.wifi.resources
+[x] com.samsung.android.wifi.p2paware.resources
+[x] com.samsung.android.wifi.resources
+[x] com.samsung.android.wifi.h2e.resources
+[x] com.samsung.android.wifi.resources.qc
+[x] com.samsung.android.wifi.resources.wifilock
+[x] com.samsung.android.wifi.softapwpathree.resources
+[x] com.samsung.android.wifi.softap.resources
+[ ] com.samsung.android.wifi.increase.scan.interval.resources
+[ ] com.samsung.android.wifi.decrease.scan.interval.resources
+
+com.samsung.android.biometrics.app.setting
+[x] android:SemWT_com.samsung.android.biometrics.app.setting
+
+com.samsung.android.icecone
+--- android:SemWT_com.samsung.android.icecone
+
+com.sec.android.app.myfiles
+--- android:SemWT_com.sec.android.app.myfiles
+
+com.samsung.android.app.routines
+[x] android:SemWT_com.samsung.android.app.routines
+
+com.sec.android.app.dexonpc
+[x] android:SemWT_com.sec.android.app.dexonpc
+
+com.sec.android.app.launcher
+[x] android:SemWT_com.sec.android.app.launcher
+
+com.google.android.connectivity.resources
+[x] com.samsung.android.ConnectivityOverlay
+[x] com.samsung.android.ConnectivityUxOverlay
+
+com.samsung.android.setting.multisound
+[x] com.samsung.android.setting.multisound.en
+[x] android:SemWT_com.samsung.android.setting.multisound
+
+com.android.networkstack.tethering
+--- com.samsung.android.networkstack.tethering.overlay
+
+com.google.android.documentsui
+[x] com.google.android.overlay.modules.documentsui
+
+com.samsung.android.app.interpreter
+[x] android:SemWT_com.samsung.android.app.interpreter
+
+com.samsung.android.dialer
+[x] android:SemWT_com.samsung.android.dialer
+
+com.samsung.android.forest
+[x] android:SemWT_com.samsung.android.forest
+
+com.sec.android.app.vepreload
+[x] com.sec.android.app.vepreload.en
+
+com.sec.android.app.popupcalculator
+[x] android:SemWT_com.sec.android.app.popupcalculator
+
+com.sec.android.app.quicktool
+[x] android:SemWT_com.sec.android.app.quicktool
+
+com.samsung.android.fmm
+--- android:SemWT_com.samsung.android.fmm
+
+com.samsung.android.mdx
+[x] android:SemWT_com.samsung.android.mdx
+
+com.sec.unifiedwfc
+--- android:SemWT_com.sec.unifiedwfc
+
+com.samsung.android.appseparation
+[x] com.samsung.android.appseparation.en
+[x] android:SemWT_com.samsung.android.appseparation
+
+com.samsung.android.honeyboard
+[x] com.samsung.android.honeyboard.en
+[x] android:ThemePark_Keypad
+[x] android:SemWT_com.samsung.android.honeyboard
+
+com.samsung.android.scloud
+[x] android:SemWT_com.samsung.android.scloud
+
+com.samsung.android.app.soundpicker
+[x] android:SemWT_com.samsung.android.app.soundpicker
+
+com.samsung.android.app.sharelive
+[x] android:SemWT_com.samsung.android.app.sharelive
+
+com.android.settings
+[x] android:SemWT_com.android.settings
+
+com.samsung.app.newtrim
+[x] com.samsung.app.newtrim.en
+[x] android:SemWT_com.samsung.app.newtrim
+
+com.samsung.android.fast
+--- android:SemWT_com.samsung.android.fast
+
+com.samsung.android.lool
+--- android:SemWT_com.samsung.android.lool
+
+com.samsung.android.scpm
+[x] android:SemWT_com.samsung.android.scpm
+
+com.sec.android.emergencylauncher
+[x] com.sec.android.emergencylauncher.en
+[x] android:SemWT_com.sec.android.emergencylauncher
+
+com.sec.hearingadjust
+[x] com.sec.hearingadjust.en
+[x] android:SemWT_com.sec.hearingadjust
+
+com.samsung.android.callbgprovider
+--- android:SemWT_com.samsung.android.callbgprovider
+
+com.sec.android.app.firewall
+--- android:SemWT_com.sec.android.app.firewall
+
+com.samsung.android.mateagent
+--- android:SemWT_com.samsung.android.mateagent
+
+com.samsung.android.service.aircommand
+--- android:SemWT_com.samsung.android.service.aircommand
+
+com.android.vpndialogs
+--- android:SemWT_com.android.vpndialogs
+
+com.wssyncmldm
+--- android:SemWT_com.wssyncmldm
+
+com.samsung.android.samsungpassautofill
+--- android:SemWT_com.samsung.android.samsungpassautofill
+
+com.android.systemui
+[x] android:SemWT_com.android.systemui
+[x] android:ThemePark_NotificationPanel
+
+com.samsung.android.app.clockpack
+--- android:SemWT_com.samsung.android.app.clockpack
+
+com.google.android.cellbroadcastreceiver
+[x] com.google.android.overlay.modules.cellbroadcastreceiver
+
+com.sec.android.dexsystemui
+[x] com.sec.android.dexsystemui.en
+[x] android:SemWT_com.sec.android.dexsystemui
+
+com.sec.soul.tester
+--- android:SemWT_com.sec.soul.tester
+
+com.sec.android.app.camera
+[x] com.sec.android.app.camera.en
+[x] android:SemWT_com.sec.android.app.camera
+
+com.android.bluetooth
+[x] android:SemWT_com.android.bluetooth
+
+com.samsung.android.app.dressroom
+[x] android:SemWT_com.samsung.android.app.dressroom
+
+com.samsung.advancedcalling
+--- android:SemWT_com.samsung.advancedcalling
+
+com.samsung.android.mcfds
+[x] android:SemWT_com.samsung.android.mcfds
+
+com.samsung.android.sm_cn
+[x] android:SemWT_com.samsung.android.sm_cn
+
+com.samsung.android.video
+[x] android:SemWT_com.samsung.android.video
+
+com.samsung.android.bixbytouch
+--- android:SemWT_com.samsung.android.bixbytouch
+

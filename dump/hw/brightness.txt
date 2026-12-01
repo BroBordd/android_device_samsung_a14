@@ -1,0 +1,2 @@
+/sys/class/backlight/panel max=306
+/sys/class/leds/fled-s2mu106 max=255

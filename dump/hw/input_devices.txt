@@ -1,0 +1,95 @@
+I: Bus=0019 Vendor=0001 Product=0001 Version=0100
+N: Name="gpio_keys"
+P: Phys=gpio-keys/input0
+S: Sysfs=/devices/platform/gpio_keys/input/input0
+U: Uniq=
+H: Handlers=event0 sec_key_notifier sec_tsp_dumpkey 
+B: PROP=0
+B: EV=3
+B: KEY=c000000000000 0
+
+I: Bus=0018 Vendor=0001 Product=0001 Version=0100
+N: Name="s2mpu12-power-keys"
+P: Phys=s2mpu12-keys/input0
+S: Sysfs=/devices/platform/acpm_mfd_bus@11A50000/i2c-10/10-001f/s2mpu12-power-keys/input/input1
+U: Uniq=
+H: Handlers=event1 sec_key_notifier sec_tsp_dumpkey 
+B: PROP=0
+B: EV=3
+B: KEY=10000000000000 0
+
+I: Bus=001c Vendor=0000 Product=0000 Version=0000
+N: Name="sec_touchscreen"
+P: Phys=input/ts
+S: Sysfs=/devices/platform/11d00000.spi/spi_master/spi1/spi1.0/input/input2
+U: Uniq=
+H: Handlers=event2 sec_key_notifier sec_tsp_dumpkey 
+B: PROP=2
+B: EV=b
+B: KEY=4000000000000000 0 0 80 0 400 0 0 8000 0 0
+B: ABS=263800000000000
+
+I: Bus=001c Vendor=0000 Product=0000 Version=0000
+N: Name="sec_touchproximity"
+P: Phys=input/ts
+S: Sysfs=/devices/virtual/input/input3
+U: Uniq=
+H: Handlers=event3 
+B: PROP=2
+B: EV=29
+B: ABS=4000000000000000
+B: SW=0
+
+I: Bus=001c Vendor=0000 Product=0000 Version=0000
+N: Name="sec_touchpad"
+P: Phys=input/ts
+S: Sysfs=/devices/virtual/input/input4
+U: Uniq=
+H: Handlers=event4 sec_key_notifier sec_tsp_dumpkey 
+B: PROP=1
+B: EV=2b
+B: KEY=4000000000000000 0 0 80 0 e520 0 0 100000000000 0 0
+B: ABS=4263800000000003
+B: SW=0
+
+I: Bus=0000 Vendor=0000 Product=0000 Version=0000
+N: Name="meta_event"
+P: Phys=
+S: Sysfs=/devices/virtual/input/input5
+U: Uniq=
+H: Handlers=event5 
+B: PROP=0
+B: EV=5
+B: REL=c0
+
+I: Bus=0018 Vendor=0000 Product=0000 Version=0000
+N: Name="grip_sensor"
+P: Phys=
+S: Sysfs=/devices/virtual/input/input6
+U: Uniq=
+H: Handlers=event6 
+B: PROP=0
+B: EV=5
+B: REL=283
+
+I: Bus=0018 Vendor=0000 Product=0000 Version=0000
+N: Name="grip_notifier"
+P: Phys=
+S: Sysfs=/devices/virtual/input/input7
+U: Uniq=
+H: Handlers=event7 
+B: PROP=0
+B: EV=5
+B: REL=1
+
+I: Bus=0018 Vendor=0000 Product=0000 Version=0000
+N: Name="AUD3004X Headset Input"
+P: Phys=10-0007
+S: Sysfs=/devices/platform/acpm_mfd_bus@11A50000/i2c-10/10-0007/input/input8
+U: Uniq=
+H: Handlers=event8 
+B: PROP=0
+B: EV=23
+B: KEY=40 0 0 0 0 0 400000000 0 c000000000000 0
+B: SW=14
+

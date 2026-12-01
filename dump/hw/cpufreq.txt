@@ -1,0 +1,8 @@
+/sys/devices/system/cpu/cpu0: 442000 546000 650000 806000 949000 1053000 1157000 1300000 1456000 1586000 1742000 1846000 2002000 2210000  | energy_aware conservative ondemand userspace powersave performance schedutil 
+/sys/devices/system/cpu/cpu1: 442000 546000 650000 806000 949000 1053000 1157000 1300000 1456000 1586000 1742000 1846000 2002000 2210000  | energy_aware conservative ondemand userspace powersave performance schedutil 
+/sys/devices/system/cpu/cpu2: 442000 546000 650000 806000 949000 1053000 1157000 1300000 1456000 1586000 1742000 1846000 2002000 2210000  | energy_aware conservative ondemand userspace powersave performance schedutil 
+/sys/devices/system/cpu/cpu3: 442000 546000 650000 806000 949000 1053000 1157000 1300000 1456000 1586000 1742000 1846000 2002000 2210000  | energy_aware conservative ondemand userspace powersave performance schedutil 
+/sys/devices/system/cpu/cpu4: 442000 546000 650000 806000 949000 1053000 1157000 1300000 1456000 1586000 1742000 1846000 2002000 2210000  | energy_aware conservative ondemand userspace powersave performance schedutil 
+/sys/devices/system/cpu/cpu5: 442000 546000 650000 806000 949000 1053000 1157000 1300000 1456000 1586000 1742000 1846000 2002000 2210000  | energy_aware conservative ondemand userspace powersave performance schedutil 
+/sys/devices/system/cpu/cpu6: 442000 546000 650000 806000 949000 1053000 1157000 1300000 1456000 1586000 1742000 1846000 2002000 2210000  | energy_aware conservative ondemand userspace powersave performance schedutil 
+/sys/devices/system/cpu/cpu7: 442000 546000 650000 806000 949000 1053000 1157000 1300000 1456000 1586000 1742000 1846000 2002000 2210000  | energy_aware conservative ondemand userspace powersave performance schedutil 

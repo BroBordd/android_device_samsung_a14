@@ -1,0 +1,110 @@
+/sys/class/drm:
+total 0
+lrwxrwxrwx 1 root root    0 2026-12-01 11:28 ttm -> ../../devices/virtual/drm/ttm
+-r--r--r-- 1 root root 4096 2026-12-01 11:28 version
+
+/sys/class/graphics:
+total 0
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 fb0 -> ../../devices/platform/13060000.decon_f/graphics/fb0
+
+/sys/class/misc:
+total 0
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 android_ssusbcon -> ../../devices/virtual/misc/android_ssusbcon
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 ashmem -> ../../devices/virtual/misc/ashmem
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 aud_throughput -> ../../devices/virtual/misc/aud_throughput
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 aud_throughput_max -> ../../devices/virtual/misc/aud_throughput_max
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 aw882xx_smartpa -> ../../devices/virtual/misc/aw882xx_smartpa
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 batch_io -> ../../devices/virtual/misc/batch_io
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 bus_throughput -> ../../devices/virtual/misc/bus_throughput
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 bus_throughput_max -> ../../devices/virtual/misc/bus_throughput_max
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 cam_throughput -> ../../devices/virtual/misc/cam_throughput
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 cam_throughput_max -> ../../devices/virtual/misc/cam_throughput_max
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 caminfo -> ../../devices/virtual/misc/caminfo
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 ccic_misc -> ../../devices/virtual/misc/ccic_misc
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 cluster0_freq_max -> ../../devices/virtual/misc/cluster0_freq_max
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 cluster0_freq_min -> ../../devices/virtual/misc/cluster0_freq_min
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 cluster1_freq_max -> ../../devices/virtual/misc/cluster1_freq_max
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 cluster1_freq_min -> ../../devices/virtual/misc/cluster1_freq_min
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 cpu_dma_latency -> ../../devices/virtual/misc/cpu_dma_latency
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 cpu_online_max -> ../../devices/virtual/misc/cpu_online_max
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 cpu_online_min -> ../../devices/virtual/misc/cpu_online_min
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 device-mapper -> ../../devices/virtual/misc/device-mapper
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 device_throughput -> ../../devices/virtual/misc/device_throughput
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 device_throughput_max -> ../../devices/virtual/misc/device_throughput_max
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 display_throughput -> ../../devices/virtual/misc/display_throughput
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 display_throughput_max -> ../../devices/virtual/misc/display_throughput_max
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 dmabuf_container -> ../../devices/virtual/misc/dmabuf_container
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 dmabuf_trace -> ../../devices/virtual/misc/dmabuf_trace
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 dnc_throughput -> ../../devices/virtual/misc/dnc_throughput
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 dnc_throughput_max -> ../../devices/virtual/misc/dnc_throughput_max
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 drb -> ../../devices/virtual/misc/drb
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 dsp_throughput -> ../../devices/virtual/misc/dsp_throughput
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 dsp_throughput_max -> ../../devices/virtual/misc/dsp_throughput_max
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 ems -> ../../devices/virtual/misc/ems
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 fuse -> ../../devices/virtual/misc/fuse
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 gnss_ipc -> ../../devices/virtual/misc/gnss_ipc
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 gpu_freq_max -> ../../devices/virtual/misc/gpu_freq_max
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 gpu_freq_min -> ../../devices/virtual/misc/gpu_freq_min
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 hw_random -> ../../devices/virtual/misc/hw_random
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 intcam_throughput -> ../../devices/virtual/misc/intcam_throughput
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 intcam_throughput_max -> ../../devices/virtual/misc/intcam_throughput_max
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 is_simmian -> ../../devices/virtual/misc/is_simmian
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 loop-control -> ../../devices/virtual/misc/loop-control
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 mali0 -> ../../devices/platform/11500000.mali/misc/mali0
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 mfc_throughput -> ../../devices/virtual/misc/mfc_throughput
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 mfc_throughput_max -> ../../devices/virtual/misc/mfc_throughput_max
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 ncm_dev -> ../../devices/virtual/misc/ncm_dev
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 npu_throughput -> ../../devices/virtual/misc/npu_throughput
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 npu_throughput_max -> ../../devices/virtual/misc/npu_throughput_max
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 rfkill -> ../../devices/virtual/misc/rfkill
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 s5p-smem -> ../../devices/virtual/misc/s5p-smem
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 scaler_ext -> ../../devices/virtual/misc/scaler_ext
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 shub_data_injection -> ../../devices/virtual/misc/shub_data_injection
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 shub_sensorhub -> ../../devices/virtual/misc/shub_sensorhub
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 tnr_throughput -> ../../devices/virtual/misc/tnr_throughput
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 tnr_throughput_max -> ../../devices/virtual/misc/tnr_throughput_max
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 tun -> ../../devices/virtual/misc/tun
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 uhid -> ../../devices/virtual/misc/uhid
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 uinput -> ../../devices/virtual/misc/uinput
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 umts_toe0 -> ../../devices/virtual/misc/umts_toe0
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 usb_accessory -> ../../devices/virtual/misc/usb_accessory
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 usb_mtp_gadget -> ../../devices/virtual/misc/usb_mtp_gadget
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 vhost-vsock -> ../../devices/virtual/misc/vhost-vsock
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 vsock -> ../../devices/virtual/misc/vsock
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 watchdog -> ../../devices/platform/10050000.watchdog_cl0/misc/watchdog
+
+/sys/class/net:
+total 0
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 dummy0 -> ../../devices/virtual/net/dummy0
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 epdg0 -> ../../devices/virtual/net/epdg0
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 epdg1 -> ../../devices/virtual/net/epdg1
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 epdg2 -> ../../devices/virtual/net/epdg2
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 epdg3 -> ../../devices/virtual/net/epdg3
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 epdg4 -> ../../devices/virtual/net/epdg4
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 epdg5 -> ../../devices/virtual/net/epdg5
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 epdg6 -> ../../devices/virtual/net/epdg6
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 epdg7 -> ../../devices/virtual/net/epdg7
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 erspan0 -> ../../devices/virtual/net/erspan0
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 gre0 -> ../../devices/virtual/net/gre0
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 gretap0 -> ../../devices/virtual/net/gretap0
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 ifb0 -> ../../devices/virtual/net/ifb0
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 ifb1 -> ../../devices/virtual/net/ifb1
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 ip6_vti0 -> ../../devices/virtual/net/ip6_vti0
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 ip6gre0 -> ../../devices/virtual/net/ip6gre0
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 ip6tnl0 -> ../../devices/virtual/net/ip6tnl0
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 ip_vti0 -> ../../devices/virtual/net/ip_vti0
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 lo -> ../../devices/virtual/net/lo
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 p2p0 -> ../../devices/platform/119c0000.scsc_wifibt/net/p2p0
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 rmnet0 -> ../../devices/virtual/net/rmnet0
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 rmnet1 -> ../../devices/virtual/net/rmnet1
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 rmnet2 -> ../../devices/virtual/net/rmnet2
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 rmnet3 -> ../../devices/virtual/net/rmnet3
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 rmnet4 -> ../../devices/virtual/net/rmnet4
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 rmnet5 -> ../../devices/virtual/net/rmnet5
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 rmnet6 -> ../../devices/virtual/net/rmnet6
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 rmnet7 -> ../../devices/virtual/net/rmnet7
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 sit0 -> ../../devices/virtual/net/sit0
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 swlan0 -> ../../devices/platform/119c0000.scsc_wifibt/net/swlan0
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 tunl0 -> ../../devices/virtual/net/tunl0
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 umts_dm0 -> ../../devices/virtual/net/umts_dm0
+lrwxrwxrwx 1 root root 0 2026-12-01 11:28 wlan0 -> ../../devices/platform/119c0000.scsc_wifibt/net/wlan0

@@ -1,0 +1,71 @@
+add device 1: /dev/input/event4
+  name:     "sec_touchpad"
+  events:
+    KEY (0001): 00ac  0145  0148  014a  014d  014e  014f  01c7 
+                02be 
+    ABS (0003): 0000  : value 0, min 0, max 1080, fuzz 0, flat 0, resolution 0
+                0001  : value 0, min 0, max 2408, fuzz 0, flat 0, resolution 0
+                002f  : value 0, min 0, max 9, fuzz 0, flat 0, resolution 0
+                0030  : value 0, min 0, max 255, fuzz 0, flat 0, resolution 0
+                0031  : value 0, min 0, max 255, fuzz 0, flat 0, resolution 0
+                0035  : value 0, min 0, max 1080, fuzz 0, flat 0, resolution 0
+                0036  : value 0, min 0, max 2408, fuzz 0, flat 0, resolution 0
+                0039  : value 0, min 0, max 65535, fuzz 0, flat 0, resolution 0
+                003e  : value 0, min 0, max -1, fuzz 0, flat 0, resolution 0
+  input props:
+    INPUT_PROP_POINTER
+add device 2: /dev/input/event7
+  name:     "grip_notifier"
+  events:
+    REL (0002): 0000 
+  input props:
+    <none>
+add device 3: /dev/input/event6
+  name:     "grip_sensor"
+  events:
+    REL (0002): 0000  0001  0007  0009 
+  input props:
+    <none>
+add device 4: /dev/input/event5
+  name:     "meta_event"
+  events:
+    REL (0002): 0006  0007 
+  input props:
+    <none>
+add device 5: /dev/input/event3
+  name:     "sec_touchproximity"
+  events:
+    ABS (0003): 003e  : value 0, min 0, max -1, fuzz 0, flat 0, resolution 0
+  input props:
+    INPUT_PROP_DIRECT
+add device 6: /dev/input/event8
+  name:     "AUD3004X Headset Input"
+  events:
+    KEY (0001): 0072  0073  00e2  0246 
+    SW  (0005): 0002  0004 
+  input props:
+    <none>
+add device 7: /dev/input/event1
+  name:     "s2mpu12-power-keys"
+  events:
+    KEY (0001): 0074 
+  input props:
+    <none>
+add device 8: /dev/input/event0
+  name:     "gpio_keys"
+  events:
+    KEY (0001): 0072  0073 
+  input props:
+    <none>
+add device 9: /dev/input/event2
+  name:     "sec_touchscreen"
+  events:
+    KEY (0001): 008f  014a  01c7  02be 
+    ABS (0003): 002f  : value 0, min 0, max 9, fuzz 0, flat 0, resolution 0
+                0030  : value 0, min 0, max 255, fuzz 0, flat 0, resolution 0
+                0031  : value 0, min 0, max 255, fuzz 0, flat 0, resolution 0
+                0035  : value 0, min 0, max 1080, fuzz 0, flat 0, resolution 0
+                0036  : value 0, min 0, max 2408, fuzz 0, flat 0, resolution 0
+                0039  : value 0, min 0, max 65535, fuzz 0, flat 0, resolution 0
+  input props:
+    INPUT_PROP_DIRECT

@@ -30,10 +30,15 @@ PRODUCT_COPY_FILES += \
 # Treble / VNDK
 PRODUCT_FULL_TREBLE_OVERRIDE := true
 
+# Display: 1080x2408, stock ro.sf.lcd_density=450
+PRODUCT_AAPT_CONFIG := normal
+PRODUCT_AAPT_PREF_CONFIG := xxhdpi
+
 # Vendor properties taken from stock vendor/build.prop (values the stock vendor expects)
 PRODUCT_VENDOR_PROPERTIES += \
     ro.soc.manufacturer=Samsung \
     ro.soc.model=Exynos\ 850 \
+    ro.sf.lcd_density=450 \
     wifi.interface=wlan0 \
     aaudio.mmap_policy=2 \
     aaudio.mmap_exclusive_policy=2 \

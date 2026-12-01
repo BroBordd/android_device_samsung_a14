@@ -1,0 +1,51 @@
+Current Battery Service state:
+  AC powered: false
+  USB powered: false
+  Wireless powered: false
+  Dock powered: false
+  Max charging current: 0
+  Max charging voltage: 0
+  Charge counter: 894000
+  status: 3
+  health: 2
+  present: true
+  level: 44
+  scale: 100
+  voltage: 3701
+  temperature: 293
+  technology: Li-ion
+  batteryMiscEvent: 983040
+  batteryCurrentEvent: 1073741824
+  mSecPlugTypeSummary: 0
+  LED Charging: true
+  LED Low Battery: true
+  current now: -252
+  charge counter: 894000
+  Adaptive Fast Charging Settings: true
+  Super Fast Charging Settings: false
+FEATURE_WIRELESS_FAST_CHARGER_CONTROL: true
+  mWasUsedWirelessFastChargerPreviously: false
+  mWirelessFastChargingSettingsEnable: true
+LLB CAL: null
+LLB MAN: null
+  mSavedBatteryBeginningDate: 0
+SEC_FEATURE_BATTERY_FULL_CAPACITY: true
+  mFullCapacityEnable: false
+FEATURE_HICCUP_CONTROL: true
+FEATURE_SUPPORTED_DAILY_BOARD: true
+SEC_FEATURE_BATTERY_LIFE_EXTENDER: false
+SEC_FEATURE_USE_WIRELESS_POWER_SHARING: false
+ mProtectBatteryMode: 0
+ mProtectionThreshold: 80
+ mLtcHighThreshold: 95
+ mLtcHighSocDuration: 10080
+ mLtcReleaseThreshold: 75
+[Not Battery Adaptive Protect Mode]
+BatteryInfoBackUp
+  mSavedBatteryMaxTemp: 488
+  mSavedBatteryMaxCurrent: 3024
+  mSavedBatteryUsage: 30709114
+  mSavedFullStatusDuration: -1
+  mSavedBatteryAsoc: 85
+  mSavedBatteryBsoh: 96.24
+  FEATURE_SAVE_BATTERY_CYCLE: true

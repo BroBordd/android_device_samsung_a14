@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Values taken from the stock framework-res auto-generated RRO (SM-A145F, A145FXXU4BWK8). -->
+<resources>
+    <!-- Brightness (stock: backlight max 306, UI range 1..255) -->
+    <integer name="config_screenBrightnessDim">7</integer>
+    <integer name="config_screenBrightnessSettingDefault">128</integer>
+    <integer name="config_screenBrightnessSettingMaximum">255</integer>
+    <integer name="config_screenBrightnessSettingMinimum">1</integer>
+
+    <!-- Top-center waterdrop notch -->
+    <string name="config_mainBuiltInDisplayCutout" translatable="false">M 0,0 H -25.6 V 22.75555555555556 H 25.6 V 0 H 0 Z @dp</string>
+</resources>
