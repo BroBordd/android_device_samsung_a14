@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="brobordd" fetch="https://github.com/BroBordd" revision="lineage-21" />
+
+  <project name="android_device_samsung_a14"
+           path="device/samsung/a14" remote="brobordd" />
+
+  <project name="forksdorff"
+           path="kernel/samsung/forksdorff" remote="brobordd" revision="main" />
+
+  <!-- Add once the repo exists (after running extract-files.sh):
+  <project name="proprietary_vendor_samsung_a14"
+           path="vendor/samsung/a14" remote="brobordd" />
+  -->
+</manifest>
