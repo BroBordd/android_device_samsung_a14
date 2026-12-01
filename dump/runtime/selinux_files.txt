@@ -1,0 +1,14 @@
+total 3104
+-rw-r--r-- 1 root root  1042298 2009-01-01 01:00 plat_pub_versioned.cil
+-rw-r--r-- 1 root root        5 2009-01-01 01:00 plat_sepolicy_vers.txt
+-rw-r--r-- 1 root root        0 2009-01-01 01:00 selinux_denial_metadata
+drwxr-xr-x 2 root shell    4096 2009-01-01 01:00 sk
+-rw-r--r-- 1 root root   123417 2009-01-01 01:00 vendor_file_contexts
+-rw-r--r-- 1 root root    11278 2009-01-01 01:00 vendor_hwservice_contexts
+-rw-r--r-- 1 root root   244333 2009-01-01 01:00 vendor_mac_permissions.xml
+-rw-r--r-- 1 root root    16955 2009-01-01 01:00 vendor_property_contexts
+-rw-r--r-- 1 root root     5526 2009-01-01 01:00 vendor_seapp_contexts
+-rw-r--r-- 1 root root  1695207 2025-01-27 15:53 vendor_sepolicy.cil
+-rw-r--r-- 1 root root       75 2009-01-01 01:00 vendor_sepolicy_version
+-rw-r--r-- 1 root root     6929 2009-01-01 01:00 vendor_service_contexts
+-rw-r--r-- 1 root root     1714 2009-01-01 01:00 vndservice_contexts
