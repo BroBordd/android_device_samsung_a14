@@ -18,8 +18,36 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/rootdir/etc/fstab.s5e3830:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/fstab.s5e3830 \
     $(LOCAL_PATH)/rootdir/etc/fstab.s5e3830:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.s5e3830
 
+# Vendor/odm text configs copied verbatim from the stock device (see configs/).
+# Covers init rc, audio/media/sensor configs, permissions, sysconfig, ueventd.rc.
+# Excluded on purpose: selinux/ (built from sepolicy), vintf/ for vendor (DEVICE_MANIFEST_FILE),
+# fstab.s5e3830 (above), build.prop (generated), fs_config_*, passwd/group.
+# Binary configs and wifi firmware config come from proprietary-files.txt.
+PRODUCT_COPY_FILES += \
+    $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/vendor/etc,$(TARGET_COPY_OUT_VENDOR)/etc) \
+    $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/odm/etc,$(TARGET_COPY_OUT_ODM)/etc)
+
 # Treble / VNDK
 PRODUCT_FULL_TREBLE_OVERRIDE := true
+
+# Vendor properties taken from stock vendor/build.prop (values the stock vendor expects)
+PRODUCT_VENDOR_PROPERTIES += \
+    ro.soc.manufacturer=Samsung \
+    ro.soc.model=Exynos\ 850 \
+    wifi.interface=wlan0 \
+    aaudio.mmap_policy=2 \
+    aaudio.mmap_exclusive_policy=2 \
+    aaudio.hw_burst_min_usec=2000 \
+    ro.vendor.sec.radio.def_network=9 \
+    ro.vendor.epdg.support=true \
+    ro.camera.disableJpegR=true \
+    persist.sys.sf.color_saturation=1.0 \
+    ro.surface_flinger.vsync_event_phase_offset_ns=0 \
+    ro.surface_flinger.vsync_sf_event_phase_offset_ns=0 \
+    ro.surface_flinger.max_frame_buffer_acquired_buffers=3 \
+    ro.surface_flinger.running_without_sync_framework=false \
+    ro.surface_flinger.use_content_detection_for_refresh_rate=false \
+    ro.telephony.default_cdma_sub=0
 
 # Vendor blobs (optional until extract-files.sh has been run)
 $(call inherit-product-if-exists, vendor/samsung/a14/a14-vendor.mk)
