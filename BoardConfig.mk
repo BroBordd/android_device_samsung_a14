@@ -22,7 +22,10 @@ TARGET_2ND_CPU_VARIANT := cortex-a53
 
 # --- Platform ---
 TARGET_BOARD_PLATFORM := erd3830
-TARGET_BOOTLOADER_BOARD_NAME := erd3830
+# Stock ro.product.board is exynos3830 (verified in dump/getprop.txt); ro.board.platform stays erd3830.
+TARGET_BOOTLOADER_BOARD_NAME := exynos3830
+TARGET_SOC := s5e3830
+BOARD_VENDOR := samsung
 BOARD_NAME := SRPVK04A001
 TARGET_NO_BOOTLOADER := true
 TARGET_NO_RADIOIMAGE := true
@@ -84,6 +87,13 @@ BOARD_USERDATAIMAGE_FILE_SYSTEM_TYPE := f2fs
 TARGET_USERIMAGES_USE_EXT4 := true
 TARGET_USERIMAGES_USE_F2FS := true
 
+# Mountpoints stock init expects in the system root (all verified in dump/mounts.txt):
+# /metadata (32 MiB), /cache (204800 KiB ext4), and the /efs /prism /optics partitions.
+BOARD_USES_METADATA_PARTITION := true
+BOARD_CACHEIMAGE_FILE_SYSTEM_TYPE := ext4
+BOARD_CACHEIMAGE_PARTITION_SIZE := 209715200
+BOARD_ROOT_EXTRA_FOLDERS := efs prism optics
+
 # --- Verified boot: device vbmeta has flags=3 (disabled) ---
 BOARD_AVB_ENABLE := true
 BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += --flags 3
@@ -96,6 +106,14 @@ PRODUCT_ENFORCE_VINTF_MANIFEST := true
 
 # --- SELinux ---
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
+
+# --- Display (stock ro.sf.lcd_density=450, 1080x2408) ---
+TARGET_SCREEN_DENSITY := 450
+
+# --- Platform ---
+BOARD_SHIPPING_API_LEVEL := 33
+# device.mk sets vendor props outside the ro.vendor.* namespace (copied from stock vendor build.prop).
+BUILD_BROKEN_VENDOR_PROPERTY_NAMESPACE := true
 
 # --- Misc ---
 TARGET_USES_64_BIT_BINDER := true

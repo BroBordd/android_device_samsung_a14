@@ -4,12 +4,25 @@ LOCAL_PATH := $(call my-dir)
 PRODUCT_SHIPPING_API_LEVEL := 33
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
+# Stock dalvik heap values (4 GB class: heapsize 512m / growthlimit 256m) match this makefile; verified in dump/getprop.txt
+$(call inherit-product, frameworks/native/build/phone-xhdpi-4096-dalvik-heap.mk)
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
 
-# Overlays
-DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay
+# Overlays: runtime resource overlays only (rro_overlays/). Static DEVICE_PACKAGE_OVERLAYS
+# are not allowed together with PRODUCT_ENFORCE_RRO_TARGETS := *.
 PRODUCT_ENFORCE_RRO_TARGETS := *
+PRODUCT_PACKAGES += \
+    FrameworkResOverlay \
+    LineageSDKOverlay \
+    SystemUIOverlay \
+    TelephonyOverlay \
+    WifiOverlay
+
+# Display: 1080x2408
+TARGET_SCREEN_HEIGHT := 2408
+TARGET_SCREEN_WIDTH := 1080
 
 # fstab / init (the real vendor partition is stock, these are for build-time checks and recovery)
 PRODUCT_PACKAGES += fstab.s5e3830
