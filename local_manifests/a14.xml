@@ -8,8 +8,6 @@
   <project name="forksdorff"
            path="kernel/samsung/forksdorff" remote="brobordd" revision="main" />
 
-  <!-- Add once the repo exists (after running extract-files.sh):
   <project name="proprietary_vendor_samsung_a14"
-           path="vendor/samsung/a14" remote="brobordd" />
-  -->
+           path="vendor/samsung/a14" remote="brobordd" revision="main" />
 </manifest>
