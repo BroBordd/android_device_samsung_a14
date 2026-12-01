@@ -1,9 +1,12 @@
+SOURCE: images read from the running device, which boots BroBordd/forksdorff 5.10.272 (NOT Samsung stock boot/vendor_boot).
+The vendor/odm/product/system userspace dumps are stock Samsung A145FXXU4BWK8; the boot chain below is forksdorff's.
+
 boot.img        v4, kernel-only (ramdisk 0), kernel 39143936 B, cmdline empty (bootloader supplies it), os_version 0x1c000194
 init_boot.img   v4, ramdisk 2512086 B
 vendor_boot.img v4, pagesize 2048, kernel_addr 0x10008000, ramdisk_addr 0x11000000, tags_addr 0x10000100, dtb_addr 0x11f00000,
                 dtb 142612 B, ramdisk fragments: platform (lz4 legacy, 7063552 B raw) + dlkm (lz4 legacy, 38839808 B raw, 256 modules),
                 cmdline empty, bootconfig size 0
 vbmeta.img      AVB0, flags 3 (verification disabled)
-partition sizes match BoardConfig.mk: boot 64M, vendor_boot 32M, init_boot 16M, dtbo 8M, recovery 104M (custom TWRP-style), vbmeta 512K
-touch panel firmware lives in the vendor_boot platform ramdisk (vendor/firmware: ft8720, nt36672, ili7807), not in /vendor
+partition sizes (device partition table) match BoardConfig.mk: boot 64M, vendor_boot 32M, init_boot 16M, dtbo 8M, recovery 104M (custom TWRP-style), vbmeta 512K
+touch panel firmware is packed in the forksdorff vendor_boot platform ramdisk (unverified whether stock does the same) (vendor/firmware: ft8720, nt36672, ili7807), not in /vendor
 first_stage_ramdisk/fstab.s5e3830 and /fstab.s5e3830 are identical to rootdir/etc/fstab.s5e3830
